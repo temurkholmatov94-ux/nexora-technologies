@@ -75,7 +75,7 @@ footer{background:#310017;color:#e8cbd5;border-color:#ffffff20}
 
 /* NEXORA reference showcase — matching the supplied brand-board layout */
 .brand-showcase{background:#f9e5e2;color:#2b0717;padding:18px 1.1% 22px}
-.showcase-banner{position:relative;overflow:hidden;min-height:280px;border-radius:22px;padding:38px 6%;display:flex;align-items:center;gap:34px;background:linear-gradient(105deg,rgba(38,0,17,.2),rgba(36,0,15,.1)),url('nexora-hero.jpg') center 44%/cover,#51001f;box-shadow:0 12px 32px #4a001a20}
+.showcase-banner{position:relative;overflow:hidden;min-height:280px;border-radius:22px;padding:38px 6%;display:flex;align-items:center;gap:34px;background:linear-gradient(105deg,rgba(38,0,17,.2),rgba(36,0,15,.1)),url('assets/nexora-ai-hero.svg') center 44%/cover,#51001f;box-shadow:0 12px 32px #4a001a20}
 .showcase-banner:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#350016e8 0%,#4a0015c9 43%,transparent 82%)}
 .showcase-brand,.showcase-message{position:relative;z-index:1}
 .showcase-brand{display:flex;align-items:center;gap:16px;min-width:300px;border-right:1px solid #ffe5b988;padding-right:30px}
@@ -98,7 +98,7 @@ footer{background:#310017;color:#e8cbd5;border-color:#ffffff20}
 .profile-highlights small{font-size:9px;color:#fff}
 .profile-actions{display:flex;gap:8px}.profile-actions>*{flex:1;text-align:center;padding:10px;border:1px solid #666;border-radius:9px;font-size:12px}.profile-actions b{background:#b40043;border-color:#b40043}
 .social-tile{position:relative;overflow:hidden;border-radius:18px;padding:22px 24px;background:#4c001f;color:#fff;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 10px 25px #3a00151a}
-.social-tile:before{content:"";position:absolute;inset:0;background-image:url('nexora-hero.jpg');background-size:cover;background-position:center;opacity:.72;transition:transform .5s}
+.social-tile:before{content:"";position:absolute;inset:0;background-image:url('assets/nexora-ai-hero.svg');background-size:cover;background-position:center;opacity:.72;transition:transform .5s}
 .social-tile:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#380016df,#4c001866 72%,#38001622)}
 .social-tile>*{position:relative;z-index:1}
 .tile-logo{font-size:10px;letter-spacing:2px;color:#ffe3a4;font-weight:700}
