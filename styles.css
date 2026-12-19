@@ -112,3 +112,45 @@ footer{background:#310017;color:#e8cbd5;border-color:#ffffff20}
 .tile-city:before{background-position:45% 72%}
 @media(max-width:850px){.showcase-banner{min-height:250px;padding:28px;gap:20px}.showcase-brand{min-width:220px}.showcase-mark{font-size:65px}.showcase-brand strong{font-size:24px}.showcase-features span{padding:6px 8px}.social-showcase{grid-template-columns:1fr 1fr;grid-template-rows:230px 230px 230px}.social-profile{grid-row:span 2}.tile-city{grid-column:2}}
 @media(max-width:560px){.brand-showcase{padding:10px}.showcase-banner{display:block;padding:24px 20px;min-height:340px;background-position:68% center}.showcase-brand{border:0;padding:0;min-width:0;margin-bottom:22px}.showcase-mark{font-size:56px}.showcase-brand strong{font-size:22px}.showcase-brand small{font-size:8px}.showcase-message>strong{font-size:23px}.showcase-message>span{font-size:15px}.showcase-features{gap:4px}.showcase-features span{font-size:9px;padding:5px 7px;border:0}.social-showcase{grid-template-columns:1fr 1fr;grid-template-rows:290px 180px 180px;gap:8px}.social-profile{grid-column:span 2;grid-row:auto;padding:16px}.profile-avatar{width:65px;height:65px;font-size:40px}.profile-highlights{margin:12px 0}.social-tile{padding:14px}.social-tile strong{font-size:18px}.tile-server p{font-size:9px}}
+
+
+/* Mobile refinement: keep the android fully visible and prevent hero overlap */
+@media(max-width:640px){
+  .hero-premium{
+    display:flex;
+    flex-direction:column;
+    min-height:0;
+    padding:48px 6% 66px;
+  }
+  .hero-premium .hero-copy{max-width:100%;width:100%}
+  .hero-premium h1{font-size:clamp(35px,9vw,42px);line-height:1.08;letter-spacing:-1.6px}
+  .hero-premium .hero-lead{max-width:100%;font-size:14px}
+  .hero-premium .hero-actions{flex-wrap:wrap;gap:12px}
+  .hero-metrics{display:grid;grid-template-columns:1fr 1fr;gap:14px 0;width:100%}
+  .hero-metrics div{min-width:0;width:100%;padding:0 10px}
+  .hero-metrics div:nth-child(2){border-right:0}
+  .hero-art-premium{
+    position:relative;
+    inset:auto;
+    width:100%;
+    height:clamp(250px,78vw,340px);
+    margin:18px 0 0;
+    opacity:1;
+    overflow:hidden;
+  }
+  .hero-art-premium .hero-android{
+    position:absolute;
+    inset:0;
+    width:100%;
+    height:100%;
+    object-fit:contain;
+    object-position:center;
+  }
+  .hero-premium .hero-bottom{bottom:20px}
+  .showcase-banner{background-position:68% center}
+  .social-tile:before{background-image:none;opacity:1}
+  .tile-brain:before{background:radial-gradient(circle at 78% 35%,#ff4385 0,#8d1748 18%,transparent 48%),linear-gradient(135deg,#210013,#71002e)}
+  .tile-server:before{background:repeating-linear-gradient(90deg,#250013 0 12px,#590022 13px 16px,#19000d 17px 25px)}
+  .tile-innovation:before{background:radial-gradient(ellipse at 75% 35%,#d72b68,transparent 40%),linear-gradient(135deg,#3a001b,#970039)}
+  .tile-city:before{background:linear-gradient(155deg,transparent 45%,#f2c87544 46%,transparent 48%),linear-gradient(135deg,#17000d,#65002a 65%,#210012)}
+}
