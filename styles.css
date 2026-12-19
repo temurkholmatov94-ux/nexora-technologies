@@ -154,3 +154,13 @@ footer{background:#310017;color:#e8cbd5;border-color:#ffffff20}
   .tile-innovation:before{background:radial-gradient(ellipse at 75% 35%,#d72b68,transparent 40%),linear-gradient(135deg,#3a001b,#970039)}
   .tile-city:before{background:linear-gradient(155deg,transparent 45%,#f2c87544 46%,transparent 48%),linear-gradient(135deg,#17000d,#65002a 65%,#210012)}
 }
+
+/* Fix narrow and desktop-mode mobile browsers: stack hero and show full android */
+@media (max-width:1100px){
+ .hero-premium{min-height:0;padding:58px 6% 76px;display:flex;flex-direction:column;align-items:stretch}
+ .hero-premium .hero-copy{width:100%;max-width:760px}
+ .hero-premium h1{font-size:clamp(38px,6vw,58px)}
+ .hero-art-premium{position:relative;inset:auto;width:100%;height:clamp(300px,54vw,470px);margin:24px 0 0;overflow:hidden;opacity:1}
+ .hero-art-premium .hero-android{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:center}
+ .hero-premium .hero-bottom{bottom:20px}
+}
