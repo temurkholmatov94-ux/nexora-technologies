@@ -1,61 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
-<title id="title">NEXORA futuristic AI android</title><desc id="desc">A luminous futuristic android in profile overlooking a crimson cyberpunk city, with gold and magenta light trails.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 820" role="img" aria-labelledby="t d">
+<title id="t">NEXORA cinematic android</title><desc id="d">A premium silver humanoid AI android in left-facing profile, with crimson illuminated mechanical details, a gold NEXORA insignia and a futuristic city at night.</desc>
 <defs>
- <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#17000d"/><stop offset=".62" stop-color="#52001f"/><stop offset="1" stop-color="#10000b"/></linearGradient>
- <radialGradient id="glow"><stop stop-color="#ff4c8a" stop-opacity=".75"/><stop offset="1" stop-color="#d00050" stop-opacity="0"/></radialGradient>
- <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0dc"/><stop offset=".22" stop-color="#d9c5cb"/><stop offset=".48" stop-color="#62616f"/><stop offset=".7" stop-color="#181827"/><stop offset="1" stop-color="#d4a7b0"/></linearGradient>
- <linearGradient id="gold" x2="1" y2="1"><stop stop-color="#fff0b4"/><stop offset=".45" stop-color="#d7a94e"/><stop offset="1" stop-color="#fff0c0"/></linearGradient>
- <linearGradient id="pink" x2="1" y2="1"><stop stop-color="#ff8ab2"/><stop offset=".5" stop-color="#e60055"/><stop offset="1" stop-color="#4a001f"/></linearGradient>
- <filter id="blur"><feGaussianBlur stdDeviation="28"/></filter>
- <filter id="shine"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <linearGradient id="night" x2="0" y2="1"><stop stop-color="#17000c"/><stop offset=".55" stop-color="#4c0625"/><stop offset="1" stop-color="#10000b"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#f51b68" stop-opacity=".62"/><stop offset="1" stop-color="#6b002c" stop-opacity="0"/></radialGradient>
+ <linearGradient id="ceramic" x1=".1" y1="0" x2=".85" y2="1"><stop stop-color="#fff8f1"/><stop offset=".18" stop-color="#e8dce0"/><stop offset=".38" stop-color="#a6a0ad"/><stop offset=".58" stop-color="#f4e8e8"/><stop offset=".78" stop-color="#777482"/><stop offset="1" stop-color="#252333"/></linearGradient>
+ <linearGradient id="steel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f8e6e7"/><stop offset=".2" stop-color="#777786"/><stop offset=".42" stop-color="#171724"/><stop offset=".7" stop-color="#a8a0ae"/><stop offset="1" stop-color="#282333"/></linearGradient>
+ <linearGradient id="gold" x2="1" y2="1"><stop stop-color="#fff4c8"/><stop offset=".35" stop-color="#d9ad57"/><stop offset=".7" stop-color="#fff0b4"/><stop offset="1" stop-color="#9b682b"/></linearGradient>
+ <linearGradient id="red" x2="1" y2="1"><stop stop-color="#ff9dbd"/><stop offset=".35" stop-color="#ff1b69"/><stop offset="1" stop-color="#71002f"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="12" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <filter id="soft"><feGaussianBlur stdDeviation="35"/></filter>
 </defs>
-<rect width="1200" height="900" fill="url(#bg)"/>
-<ellipse cx="790" cy="480" rx="430" ry="390" fill="url(#glow)"/>
-<path d="M0 680L1200 600V900H0Z" fill="#18000f"/>
-<g opacity=".72" fill="#16000f" stroke="#9b164a" stroke-width="2">
- <path d="M0 650V490h55v160M70 650V420h62v230M145 650V520h50v130M210 650V370h70v280M300 650V470h42v180M360 650V330h65v320M445 650V440h52v210M510 650V390h75v260M600 650V490h50v160M670 650V350h70v300M755 650V460h55v190M830 650V300h80v350M925 650V410h55v240M1000 650V350h80v300M1090 650V465h55v185M1160 650V390h40v260"/>
+<rect width="1000" height="820" fill="url(#night)"/><ellipse cx="690" cy="420" rx="420" ry="400" fill="url(#halo)"/>
+<g opacity=".68" fill="#170b19" stroke="#a01b50" stroke-width="2">
+ <path d="M0 660V480h45v180M58 660V400h56v260M125 660V510h43v150M180 660V350h58v310M250 660V460h42v200M305 660V300h66v360M382 660V430h42v230M435 660V365h70v295M520 660V475h45v185M580 660V330h68v330M660 660V435h45v225M720 660V280h74v380M805 660V400h55v260M870 660V345h72v315M955 660V470h45v190"/>
 </g>
-<g fill="none" stroke="#f33d79" opacity=".8" filter="url(#shine)">
- <path d="M0 720Q360 670 690 720T1200 650" stroke-width="5"/>
- <path d="M0 755Q380 690 760 755T1200 700" stroke-width="2"/>
-</g>
-<g fill="#ffd88b" opacity=".9"><circle cx="105" cy="520" r="3"/><circle cx="265" cy="450" r="3"/><circle cx="390" cy="395" r="3"/><circle cx="720" cy="460" r="3"/><circle cx="980" cy="420" r="3"/></g>
-<!-- android shoulders and neck -->
-<path d="M640 900Q650 760 770 700L930 680Q1080 720 1200 820V900Z" fill="#151523" stroke="#b98d9f" stroke-width="5"/>
-<path d="M775 690L810 570L965 555L1020 730L910 795Z" fill="url(#metal)" stroke="#f1c7cb" stroke-width="5"/>
-<path d="M830 665L865 595L950 590L985 710L905 755Z" fill="#1a1b2a" stroke="#d9a8b6" stroke-width="4"/>
-<path d="M875 620L940 615L956 680L906 716L865 674Z" fill="url(#pink)" opacity=".75"/>
-<!-- head silhouette, facing left -->
-<path d="M915 130Q820 110 760 175Q720 220 725 300L690 360Q670 395 700 415L738 430Q745 505 810 540L890 548Q955 520 985 445L1010 340Q1035 220 965 160Z" fill="url(#metal)" stroke="#ffe4d9" stroke-width="7"/>
-<path d="M725 295Q680 300 675 345Q665 382 704 401L752 390L773 320Z" fill="#1b1a29" stroke="#e6b8c4" stroke-width="5"/>
-<path d="M701 350L750 360L740 390L699 382" fill="none" stroke="#e9c5c8" stroke-width="5"/>
-<!-- face plane -->
-<path d="M760 205Q820 160 890 190Q930 215 930 285L895 345L850 365L815 345L780 305Z" fill="#f1dce0" opacity=".9"/>
-<path d="M770 285Q805 270 840 286" stroke="#352338" stroke-width="8" stroke-linecap="round"/>
-<path d="M780 303L824 310" stroke="#f22c70" stroke-width="7" filter="url(#shine)"/>
-<path d="M815 345Q850 365 883 344" fill="none" stroke="#9a566e" stroke-width="5"/>
-<path d="M842 385Q890 400 930 365" fill="none" stroke="#fff0d8" stroke-width="5" opacity=".75"/>
-<!-- crown / rear mechanical shell -->
-<path d="M840 160Q865 70 980 75Q1095 90 1100 215L1065 370L1010 410L970 330Q1020 230 950 180Z" fill="#11111d" stroke="#d7b4c1" stroke-width="8"/>
-<path d="M900 115Q1010 65 1060 150L1085 245L1035 300L1000 235Q1010 165 945 160Z" fill="#2a1b2b" stroke="#f3c8d1" stroke-width="5"/>
-<path d="M930 125Q1010 90 1045 170" fill="none" stroke="url(#gold)" stroke-width="12"/>
-<!-- ear ring with N emblem -->
-<circle cx="1010" cy="310" r="105" fill="#080813" stroke="url(#gold)" stroke-width="13"/>
-<circle cx="1010" cy="310" r="82" fill="#30051f" stroke="#f12d72" stroke-width="6"/>
-<circle cx="1010" cy="310" r="62" fill="url(#pink)" opacity=".4"/>
-<path d="M980 350V270L1040 350V270" fill="none" stroke="url(#gold)" stroke-width="17" stroke-linecap="round" stroke-linejoin="round" filter="url(#shine)"/>
-<path d="M1050 260L1070 245" stroke="#ff4a83" stroke-width="9"/>
-<!-- jaw and neck plating -->
-<path d="M755 405L800 445L790 500L845 545L820 580L750 530L720 450Z" fill="#222333" stroke="#d5aab7" stroke-width="5"/>
-<path d="M785 450L820 480L805 520" fill="none" stroke="url(#gold)" stroke-width="8"/>
-<path d="M930 420L970 455L950 515L900 545" fill="none" stroke="#ff477e" stroke-width="8"/>
-<path d="M870 560L900 600L970 590" fill="none" stroke="url(#gold)" stroke-width="7"/>
+<path d="M0 690Q250 640 500 690T1000 660" fill="none" stroke="#ff3979" stroke-width="4" filter="url(#glow)"/>
+<g fill="#ffb8cc"><circle cx="200" cy="520" r="3"/><circle cx="345" cy="420" r="3"/><circle cx="590" cy="470" r="3"/><circle cx="875" cy="390" r="3"/></g>
+<!-- neck and torso -->
+<path d="M520 820Q530 680 635 615L835 600Q950 670 1000 770V820Z" fill="url(#steel)" stroke="#d8c3ce" stroke-width="5"/>
+<path d="M640 590L680 490L835 475L875 645L770 720L650 680Z" fill="url(#steel)" stroke="#f1dce0" stroke-width="5"/>
+<path d="M690 540L810 530L830 625L760 670L685 625Z" fill="#171724" stroke="#a8a0ae" stroke-width="4"/>
+<path d="M710 575L810 570" stroke="url(#red)" stroke-width="7" filter="url(#glow)"/>
+<!-- head shell, profile facing left -->
+<path d="M700 105Q600 45 505 105Q435 150 425 245L390 320Q365 360 395 390L435 410Q445 505 515 550Q590 590 665 540Q735 485 755 390L780 260Q785 155 700 105Z" fill="url(#ceramic)" stroke="#fff0ef" stroke-width="7"/>
+<!-- forehead and face plate -->
+<path d="M455 215Q500 120 610 135Q680 145 700 225L675 310L625 355L545 360L475 315Z" fill="#f5e8e8" opacity=".92"/>
+<path d="M455 278Q495 260 540 278" fill="none" stroke="#292331" stroke-width="10" stroke-linecap="round"/>
+<path d="M462 292Q500 300 530 292" fill="none" stroke="#ff3b78" stroke-width="5" filter="url(#glow)"/>
+<path d="M520 355Q555 370 600 350" fill="none" stroke="#9c6578" stroke-width="5"/>
+<path d="M492 395Q555 425 625 385" fill="none" stroke="#fff6ef" stroke-width="5" opacity=".8"/>
+<path d="M410 335Q385 350 397 380L435 396L458 370" fill="url(#steel)" stroke="#e8cbd3" stroke-width="5"/>
+<!-- rear cranial mechanics -->
+<path d="M600 105Q640 20 765 52Q895 86 895 210L865 365L805 420L755 335Q810 225 730 160Z" fill="#11111c" stroke="#d9c3ce" stroke-width="8"/>
+<path d="M660 85Q775 35 840 140L865 235L820 295L790 210Q790 135 710 140Z" fill="url(#steel)" stroke="#f5dce2" stroke-width="5"/>
+<path d="M690 90Q790 55 835 150" fill="none" stroke="url(#gold)" stroke-width="12"/>
+<path d="M730 145L840 175L860 250" fill="none" stroke="#303040" stroke-width="13"/>
+<!-- signature ear module -->
+<circle cx="795" cy="330" r="118" fill="#080811" stroke="url(#gold)" stroke-width="13"/>
+<circle cx="795" cy="330" r="96" fill="#260719" stroke="#ff2d70" stroke-width="8" filter="url(#glow)"/>
+<circle cx="795" cy="330" r="76" fill="url(#red)" opacity=".28"/>
+<path d="M760 380V280L830 380V280" fill="none" stroke="url(#gold)" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>
+<path d="M842 260L862 242" stroke="#ff4d87" stroke-width="10"/>
+<!-- jaw and cheek armor -->
+<path d="M430 390L470 435L470 500L535 560L505 600L425 540L400 440Z" fill="url(#steel)" stroke="#e9cbd5" stroke-width="5"/>
+<path d="M465 445L505 485L490 530" fill="none" stroke="url(#gold)" stroke-width="8"/>
+<path d="M630 420L685 460L660 530L600 565" fill="none" stroke="#ff3978" stroke-width="9" filter="url(#glow)"/>
 <!-- shoulder armor -->
-<path d="M810 735Q840 650 930 650Q1060 655 1140 760L1085 810Q980 750 900 790L835 835Z" fill="url(#metal)" stroke="#f2c5d0" stroke-width="6"/>
-<path d="M930 680Q1030 700 1090 770" fill="none" stroke="#ff477e" stroke-width="10" filter="url(#shine)"/>
-<path d="M850 810L910 780L970 805" fill="none" stroke="url(#gold)" stroke-width="8"/>
-<!-- gold light ribbons -->
-<path d="M0 820Q230 690 420 820T800 815" fill="none" stroke="url(#gold)" stroke-width="10" opacity=".8" filter="url(#shine)"/>
-<path d="M0 850Q230 720 420 850T800 845" fill="none" stroke="#e71d60" stroke-width="3"/>
-<g font-family="Arial,sans-serif" fill="#f5dca7" opacity=".8" letter-spacing="5"><text x="62" y="90" font-size="22">NEXORA / INTELLIGENCE</text><text x="64" y="125" font-size="12">AI FOR A SMARTER WORLD</text></g>
+<path d="M590 700Q650 600 760 600Q900 615 980 735L925 790Q830 720 730 770L630 815Z" fill="url(#ceramic)" stroke="#f1dce0" stroke-width="6"/>
+<path d="M700 645Q830 665 910 750" fill="none" stroke="#ff3b79" stroke-width="11" filter="url(#glow)"/>
+<path d="M650 775L720 745L790 775" fill="none" stroke="url(#gold)" stroke-width="8"/>
+<path d="M570 720L620 675L665 690" fill="none" stroke="#252434" stroke-width="14"/>
+<!-- atmospheric orbit arcs -->
+<g fill="none" stroke="#ff3d7c" opacity=".55"><path d="M340 620Q520 190 930 130" stroke-width="2"/><path d="M450 720Q650 300 1000 270" stroke-width="1.5"/></g>
+<g font-family="Arial,sans-serif" fill="#f5dca7" letter-spacing="5"><text x="48" y="72" font-size="18" opacity=".8">NEXORA / INTELLIGENCE</text><text x="50" y="105" font-size="10" opacity=".65">AI FOR A SMARTER WORLD</text></g>
 </svg>
