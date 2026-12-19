@@ -71,3 +71,44 @@ body{background:#fff0ec}
 footer{background:#310017;color:#e8cbd5;border-color:#ffffff20}
 @media(max-width:1100px){.quick-services{grid-template-columns:repeat(2,minmax(0,1fr))}.quick-feature{grid-column:span 2}.hero-art-premium{width:52%;right:-7%;opacity:.88}.hero-premium .hero-copy{max-width:58%}}
 @media(max-width:640px){.site-header{padding:0 6%}.main-nav{background:#590021}.hero-premium{padding:62px 6% 70px;min-height:840px}.hero-premium .hero-copy{max-width:100%}.hero-premium h1{font-size:42px}.hero-premium .hero-lead{font-size:14px;max-width:94%}.hero-art-premium{width:112%;height:400px;right:-31%;top:425px;opacity:.74}.hero-metrics{flex-wrap:wrap;row-gap:15px;margin-top:25px}.hero-metrics div{min-width:42%;padding-left:12px}.hero-metrics div:nth-child(2){border:0}.hero-metrics b{font-size:18px}.hero-metrics span{font-size:10px}.quick-services{grid-template-columns:1fr 1fr;padding:18px 4% 24px;gap:8px}.quick-card{padding:16px 13px;min-height:190px}.quick-card h3{font-size:13px}.quick-card p{font-size:11px}.quick-feature{grid-column:span 2;min-height:150px}.trust-strip{padding:5px 5% 35px}.trust-strip p{font-size:13px}.trust-strip>div{font-size:11px}.trust-strip i{display:none}.capabilities{padding-top:70px}}
+
+
+/* NEXORA reference showcase — matching the supplied brand-board layout */
+.brand-showcase{background:#f9e5e2;color:#2b0717;padding:18px 1.1% 22px}
+.showcase-banner{position:relative;overflow:hidden;min-height:280px;border-radius:22px;padding:38px 6%;display:flex;align-items:center;gap:34px;background:linear-gradient(105deg,rgba(38,0,17,.2),rgba(36,0,15,.1)),url('nexora-hero.jpg') center 44%/cover,#51001f;box-shadow:0 12px 32px #4a001a20}
+.showcase-banner:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#350016e8 0%,#4a0015c9 43%,transparent 82%)}
+.showcase-brand,.showcase-message{position:relative;z-index:1}
+.showcase-brand{display:flex;align-items:center;gap:16px;min-width:300px;border-right:1px solid #ffe5b988;padding-right:30px}
+.showcase-mark{font:800 90px/1 Manrope,sans-serif;letter-spacing:-12px;color:#f2c875;text-shadow:0 0 24px #f03b79}
+.showcase-brand strong{font:700 35px Manrope;letter-spacing:3px;color:#fff}
+.showcase-brand small{display:block;color:#f5d58e;letter-spacing:6px;font-size:11px;margin-top:5px}
+.showcase-message>strong{font:600 clamp(21px,2.3vw,34px)/1.2 Manrope;color:#fff}
+.showcase-message>span{display:block;color:#f4d38d;font:500 19px Manrope;margin-top:12px}
+.showcase-features{display:flex;flex-wrap:wrap;gap:0;margin-top:24px}
+.showcase-features span{padding:7px 16px;border-right:1px solid #f6d58a66;color:#ffe7b0;font-size:12px}
+.social-showcase{display:grid;grid-template-columns:1fr 1fr 1fr;grid-template-rows:260px 260px;gap:14px;margin:14px 0 0}
+.social-profile{grid-row:span 2;background:#09090c;color:#fff;border-radius:22px;padding:20px 22px;overflow:hidden;box-shadow:0 10px 30px #3a00151a}
+.phone-top{display:flex;justify-content:space-between;font-weight:700;font-size:13px;margin-bottom:22px}
+.profile-head{display:flex;align-items:center;gap:15px;margin-bottom:18px}
+.profile-avatar{width:82px;height:82px;border-radius:50%;display:grid;place-items:center;font:800 50px Manrope;color:#f5cf79;border:3px solid #d72b72;box-shadow:inset 0 0 20px #c2225c55}
+.profile-head b{font-size:14px}.profile-head small{display:block;color:#ddd;font-size:10px;margin-top:8px}
+.social-profile h3{font-size:16px;margin:10px 0 3px}.social-profile p{font-size:12px;line-height:1.8;color:#e8e3e5;margin:5px 0}
+.profile-highlights{display:flex;justify-content:space-between;margin:20px 0}
+.profile-highlights span{width:52px;height:52px;border:1px solid #e5bd65;border-radius:50%;display:grid;place-items:center;color:#f2c975;font-size:22px}
+.profile-highlights small{font-size:9px;color:#fff}
+.profile-actions{display:flex;gap:8px}.profile-actions>*{flex:1;text-align:center;padding:10px;border:1px solid #666;border-radius:9px;font-size:12px}.profile-actions b{background:#b40043;border-color:#b40043}
+.social-tile{position:relative;overflow:hidden;border-radius:18px;padding:22px 24px;background:#4c001f;color:#fff;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 10px 25px #3a00151a}
+.social-tile:before{content:"";position:absolute;inset:0;background-image:url('nexora-hero.jpg');background-size:cover;background-position:center;opacity:.72;transition:transform .5s}
+.social-tile:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#380016df,#4c001866 72%,#38001622)}
+.social-tile>*{position:relative;z-index:1}
+.tile-logo{font-size:10px;letter-spacing:2px;color:#ffe3a4;font-weight:700}
+.social-tile strong{font:700 clamp(20px,2vw,28px)/1.12 Manrope;text-shadow:0 2px 10px #27000f}
+.social-tile .tile-cta{align-self:flex-start;border:1px solid #f5d58e;border-radius:30px;padding:8px 15px;color:#ffe8b2;font-size:11px}
+.tile-brain:before{background-position:70% 42%}
+.tile-brain i{position:absolute;right:8%;top:28%;font-size:85px;color:#ffb5cf;text-shadow:0 0 40px #ff2c81}
+.tile-server:before{background-position:88% 65%;filter:saturate(1.5)}
+.tile-server p{font-size:11px;line-height:1.8;margin:0;color:#fff1e9}
+.tile-innovation:before{background-position:92% 45%;transform:scaleX(-1)}
+.tile-city:before{background-position:45% 72%}
+@media(max-width:850px){.showcase-banner{min-height:250px;padding:28px;gap:20px}.showcase-brand{min-width:220px}.showcase-mark{font-size:65px}.showcase-brand strong{font-size:24px}.showcase-features span{padding:6px 8px}.social-showcase{grid-template-columns:1fr 1fr;grid-template-rows:230px 230px 230px}.social-profile{grid-row:span 2}.tile-city{grid-column:2}}
+@media(max-width:560px){.brand-showcase{padding:10px}.showcase-banner{display:block;padding:24px 20px;min-height:340px;background-position:68% center}.showcase-brand{border:0;padding:0;min-width:0;margin-bottom:22px}.showcase-mark{font-size:56px}.showcase-brand strong{font-size:22px}.showcase-brand small{font-size:8px}.showcase-message>strong{font-size:23px}.showcase-message>span{font-size:15px}.showcase-features{gap:4px}.showcase-features span{font-size:9px;padding:5px 7px;border:0}.social-showcase{grid-template-columns:1fr 1fr;grid-template-rows:290px 180px 180px;gap:8px}.social-profile{grid-column:span 2;grid-row:auto;padding:16px}.profile-avatar{width:65px;height:65px;font-size:40px}.profile-highlights{margin:12px 0}.social-tile{padding:14px}.social-tile strong{font-size:18px}.tile-server p{font-size:9px}}
